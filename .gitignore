@@ -1,0 +1,15 @@
+# Script state & alert data — contains real account names, never commit
+State/
+
+# Generated reports and logs
+*.csv
+*.log
+
+# PowerShell artifacts
+*.ps1xml
+*.psc1
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
